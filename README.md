@@ -78,7 +78,7 @@
 ---
 
 <a id="team"></a>
-## **2. 팀원 소개(이름 기재X)**
+## **2. 팀원 소개**
 
 | <img src="docs/images/team/mentee1.jpg" width="120" alt="멘티1"> | <img src="docs/images/team/mentee2.jpg" width="120" alt="멘티2"> | <img src="docs/images/team/mentee3.jpg" width="120" alt="멘티3"> | <img src="docs/images/team/mentee4.jpg" width="120" alt="멘티4"> |
 |:---:|:---:|:---:|:---:|
